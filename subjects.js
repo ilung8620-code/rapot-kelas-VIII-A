@@ -2,62 +2,62 @@ export const SUBJECTS = [
   {
     code: "PAI",
     name: "Pendidikan Agama Islam dan Budi Pekerti",
-    topic: "iman kepada kitab-kitab Allah, perilaku amanah dan jujur, tata cara salat sunah (gerhana, istiska, jenazah), serta sejarah ilmu pengetahuan masa Bani Umayyah"
+    topic: "sikap optimis, ikhtiar, dan tawakal, iman kepada hari akhir, jujur dan menepati janji, serta tata cara kurban dan akikah"
   },
   {
     code: "PANCASILA",
     name: "Pendidikan Pancasila",
-    topic: "kedudukan dan fungsi Pancasila, tata urutan peraturan perundang-undangan di Indonesia, serta kesadaran hukum dalam kehidupan berbangsa"
+    topic: "dinamika perwujudan Pancasila, pokok pikiran Pembukaan UUD NRI Tahun 1945, serta kedaulatan Negara Kesatuan Republik Indonesia"
   },
   {
     code: "MATEMATIKA",
     name: "Matematika",
-    topic: "penyederhanaan bentuk aljabar, konsep relasi dan fungsi, serta penyelesaian sistem persamaan linear dua variabel (SPLDV)"
+    topic: "bilangan berpangkat dan bentuk akar, persamaan dan fungsi kuadrat, serta transformasi geometri"
   },
   {
     code: "BINDO",
     name: "Bahasa Indonesia",
-    topic: "menganalisis teks laporan hasil observasi, merancang iklan, slogan, dan poster, serta menyusun artikel ilmiah populer"
+    topic: "menganalisis teks laporan percobaan, menyusun dan menyampaikan pidato persuasif, serta menelaah unsur pembangun teks cerpen"
   },
   {
     code: "IPA",
     name: "Ilmu Pengetahuan Alam",
-    topic: "pengenalan sel, sistem pencernaan manusia, zat aditif dan adiktif, serta usaha, energi, dan pesawat sederhana"
+    topic: "sistem reproduksi manusia, perkembangbiakan tumbuhan dan hewan, pewarisan sifat, serta listrik statis dan listrik dinamis"
   },
   {
     code: "IPS",
     name: "Ilmu Pengetahuan Sosial",
-    topic: "kondisi geografis dan pelestarian sumber daya alam Indonesia, kemajemukan masyarakat, serta dinamika mobilitas sosial"
+    topic: "kondisi geografis Benua Asia dan benua lainnya, interaksi antarnegara, serta perubahan sosial budaya dan globalisasi"
   },
   {
     code: "BING",
     name: "Bahasa Inggris",
-    topic: "ungkapan meminta perhatian dan pendapat, menyatakan kemampuan dan kemauan (ability & willingness), serta teks instruksi atau larangan sederhana"
+    topic: "ungkapan harapan dan ucapan selamat, procedure text berupa resep dan petunjuk penggunaan, serta teks label produk"
   },
   {
     code: "PJOK",
     name: "Pendidikan Jasmani, Olahraga, dan Kesehatan",
-    topic: "variasi gerak spesifik permainan bola besar dan kecil, dasar seni beladiri (pencak silat), serta penyusunan program kebugaran jasmani"
+    topic: "variasi dan kombinasi gerak permainan bola besar dan bola kecil, atletik, beladiri, serta kebugaran jasmani"
   },
   {
     code: "INFORMATIKA",
     name: "Informatika",
-    topic: "berpikir komputasional (fungsi dan himpunan), jaringan komputer lokal dan internet, serta penggunaan aplikasi perkantoran terintegrasi"
+    topic: "berpikir komputasional, sistem komputer, jaringan komputer dan internet, serta pengelolaan dan analisis data"
   },
   {
     code: "SENI",
     name: "Seni dan Budaya",
-    topic: "konsep dan prosedur menggambar model berbagai bahan, pembuatan gambar ilustrasi, serta apresiasi karya seni rupa dua dimensi"
+    topic: "konsep dan prosedur berkarya seni lukis, teknik dan bahan seni patung, serta apresiasi karya seni rupa murni"
   },
   {
     code: "MADURA",
     name: "Muatan Lokal: Bahasa Madura",
-    topic: "pemahaman cerita pendek (carèta pandha'), tembang macapat Madura, serta teknik wawancara dengan memperhatikan unggah-ungguh basa"
+    topic: "penyusunan dan penyampaian pidhâto, pemahaman legenda Madura, serta penerapan ondhâgghâ bhâsa dalam percakapan"
   },
   {
     code: "ASWAJA",
     name: "Aswaja",
-    topic: "pengertian mazhab, konsep bermadzhab (taklid, ittiba', dan tarjih), serta pengenalan struktur keorganisasian IPNU dan IPPNU"
+    topic: "konsep ukhuwah islamiyah, wathaniyah, dan basyariyah, sejarah berdirinya NU, serta peran NU dan tokohnya bagi bangsa"
   }
 ];
 
